@@ -26,4 +26,9 @@ listing. Everything added after them lives in a folder of its own.
 - [Privacy Policy](ai-phone-cleaner/privacy-policy.md)
 - [Terms of Use](ai-phone-cleaner/terms.md)
 
+## TradePulse AI
+
+- [Privacy Policy](tradepulse-ai/privacy-policy.md)
+- [Terms of Use](tradepulse-ai/terms.md)
+
 Contact: prahantlabs@gmail.com
