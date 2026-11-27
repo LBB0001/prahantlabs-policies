@@ -31,4 +31,10 @@ listing. Everything added after them lives in a folder of its own.
 - [Privacy Policy](tradepulse-ai/privacy-policy.md)
 - [Terms of Use](tradepulse-ai/terms.md)
 
+## Velora AI
+
+- [Privacy Policy](velora_ai/privacy-policy.md)
+- [Terms of Use](velora_ai/terms.md)
+- [Account & Data Deletion](velora_ai/account-deletion.md)
+
 Contact: prahantlabs@gmail.com
