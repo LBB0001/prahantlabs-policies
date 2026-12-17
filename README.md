@@ -37,4 +37,9 @@ listing. Everything added after them lives in a folder of its own.
 - [Terms of Use](velora_ai/terms.md)
 - [Account & Data Deletion](velora_ai/account-deletion.md)
 
+## Astralis
+
+- [Privacy Policy](astralis/privacy-policy.md)
+- [Terms of Use](astralis/terms.md)
+
 Contact: prahantlabs@gmail.com
