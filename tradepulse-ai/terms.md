@@ -1,5 +1,5 @@
 ---
-layout: policy
+layout: tradepulse-terms
 title: Terms of Use — TradePulse AI
 permalink: /tradepulse-ai/terms/
 ---

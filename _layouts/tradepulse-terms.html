@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Use · TradePulse AI</title>
+<link rel="icon" href="../w03.png">
+<link rel="canonical" href="https://lbb0001.github.io/prahantlabs-policies/tradepulse-ai/terms.html">
+<link rel="stylesheet" href="../legal.css">
+</head>
+<body id="top">
+<header><nav aria-label="Legal documents">
+<span class="brand"><img src="../w03.png" alt="">TradePulse AI</span>
+<div><a href="../privacy-policy.html">Privacy</a><a href="../terms.html" aria-current="page">Terms</a></div>
+</nav></header>
+<main>
+<div class="hero">
+<div><small>PrahantLabs &nbsp; / &nbsp; Legal</small>
+<h1>Terms <em>of use.</em></h1>
+<span class="date">Last updated 16 September 2026</span></div>
+<img src="../sunrise.png" alt="" style="height:auto">
+</div>
+<div class="grid">
+<aside><details open><summary>Jump to a section</summary>
+<a href="#part-1"><span>01</span>Educational purpose</a>
+<a href="#part-2"><span>02</span>Using the app</a>
+<a href="#part-3"><span>03</span>Market data</a>
+<a href="#part-4"><span>04</span>Subscriptions</a>
+<a href="#part-5"><span>05</span>Advertisements</a>
+<a href="#part-6"><span>06</span>Liability</a>
+<a href="#part-7"><span>07</span>Contact us</a>
+</details></aside>
+<article>
+{% assign sections = content | split: '<h2' %}
+{{ sections.first | split: '</p>' | slice: 1, 1 | first }}</p>
+{% for section in sections offset:1 %}
+<section id="part-{{ forloop.index }}" data-label="Terms"><h2{{ section | replace: 'prahantlabs@gmail.com', '<a href="mailto:prahantlabs@gmail.com">prahantlabs@gmail.com</a>' }}</section>
+{% endfor %}
+</article>
+</div>
+</main>
+<footer><a href="../privacy-policy.html">Privacy policy →</a><a href="#top">Back to top ↑</a></footer>
+<script>
+if (matchMedia('(max-width: 800px)').matches) document.querySelector('details').open = false;
+</script>
+</body>
+</html>

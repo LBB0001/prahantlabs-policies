@@ -1,5 +1,5 @@
 ---
-layout: policy
+layout: tradepulse-privacy-policy
 title: Privacy Policy — TradePulse AI
 permalink: /tradepulse-ai/privacy-policy/
 ---
