@@ -27,7 +27,7 @@ Tradepulse AI is developed by PrahantLabs. By installing and using this applicat
 
 ## 3. Market Charts and Third-Party Services
 
-- The TradingView widget is for viewing only. Do not submit its content for AI processing. Quotes may be delayed or unavailable. Review the time shown and the site’s terms. Only upload content you are allowed to share for analysis.
+- Use interactive charts only as permitted by the data provider. Do not submit restricted content for AI processing. Quotes may be delayed or unavailable. Review the time shown and the site’s terms. Only upload content you are allowed to share for analysis.
 - Practice charts show historical observations, not current quotes. Check the date shown. ECB reference rates are available free at https://www.ecb.europa.eu and are for information only. Stock charts use securities-js/market-data and BTC/USD charts use Maketo Bitcoin Historical Returns, licensed under https://creativecommons.org/licenses/by/4.0/. Tradepulse AI plots selected periods from these datasets.
 - PrahantLabs makes no guarantee regarding the uninterrupted availability, precision, or latency of external market data feeds.
 
