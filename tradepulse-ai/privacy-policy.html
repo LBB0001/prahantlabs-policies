@@ -17,54 +17,59 @@
 <div class="hero">
 <div><small>PrahantLabs &nbsp; / &nbsp; Legal</small>
 <h1>Privacy <em>policy.</em></h1>
-<span class="date">Last updated 16 September 2026</span></div>
+<span class="date">Last updated 17 December 2026</span></div>
 <img src="sunrise.png" alt="" style="height:auto">
 </div>
 <div class="grid">
 <aside><details open><summary>Jump to a section</summary>
-<a href="#part-1"><span>01</span>Information we access</a>
-<a href="#part-2"><span>02</span>AI chart analysis</a>
-<a href="#part-3"><span>03</span>Diagnostics</a>
-<a href="#part-4"><span>04</span>Advertisements</a>
-<a href="#part-5"><span>05</span>Children’s privacy</a>
-<a href="#part-6"><span>06</span>Contact us</a>
+<a href="#part-1"><span>01</span>Images, questions and saved history</a>
+<a href="#part-2"><span>02</span>Sharing and exports</a>
+<a href="#part-3"><span>03</span>Processing and reports</a>
+<a href="#part-4"><span>04</span>Diagnostics and measurement</a>
+<a href="#part-5"><span>05</span>Advertisements</a>
+<a href="#part-6"><span>06</span>Purchases and Subscriptions</a>
+<a href="#part-7"><span>07</span>Children's Privacy</a>
+<a href="#part-8"><span>08</span>Contact Us</a>
 </details></aside>
 <article>
-<p>TradePulse AI is developed by PrahantLabs. This policy explains how information is handled when you use the app. The short version: TradePulse AI requires no user account or registration, your scanned chart images are processed for real-time technical analysis without profiling, and the app uses standard Google diagnostic tools to detect crashes and measure feature usage.</p>
-<section id="part-1" data-label="Privacy"><h2>What Information The App Accesses</h2>
-<p>TradePulse AI is an AI-powered technical chart pattern analyzer and digital trading journal. To provide chart scanning and visual pattern recognition, the app accesses:</p>
-
+<p>Tradepulse AI is developed by PrahantLabs. You can study charts without registering a personal profile. The app and its providers use app installation identifiers and technical records to operate the service.</p>
+<section id="part-1" data-label="Privacy"><h2>Images, questions and saved history</h2>
 <ul>
-<li><strong>Camera</strong> — if you choose to scan a physical monitor, laptop screen, or printed chart, the camera is used only to capture the image you point it at. The camera stream is never recorded or broadcast.</li>
-<li><strong>Photo Library / Storage</strong> — if you pick a chart screenshot from your gallery, the app reads only the single image file you select. It does not inspect other photos or your broader file storage.</li>
-<li><strong>Local Trade Journal Data</strong> — your saved trades, risk management parameters, journal notes, and win rate history are stored exclusively on your device using local private Android storage (`SharedPreferences` and local JSON). This data is not uploaded to any private database.</li>
+<li>The Android picker gives us access to the images you select. You can choose up to three images for a study. The camera can save a temporary photo in the app cache. The app tries to remove that file after use and checks for old captures at startup.</li>
+<li>Before submitting a chart, remove balances, account numbers and private details. When you submit a chart or attach one to a question, the app sends a reduced image for AI classification. Once accepted, a larger compressed copy is sent for analysis. Ask AI also sends your question and up to six recent messages. Traffic uses HTTPS. An unsuccessful validation can still involve processing by the provider.</li>
+<li>A saved journal observation can include a preview of the first chart. A comparison image stays on your device unless you submit it for follow-up analysis. Watchlists, practice answers, trades and journal entries are kept locally. A saved chat may include image thumbnails. The app keeps up to 30 conversations and up to 50 recent messages per saved conversation.</li>
+<li>In Settings, you can disable saving future Ask AI chats or delete local chat history. Individual chats and journal entries can be deleted separately. Local deletion does not erase previous provider processing, transaction records or diagnostics. Removing a symbol from the watchlist clears it from that list.</li>
 </ul>
 </section>
-<section id="part-2" data-label="Privacy"><h2>How AI Chart Analysis Works</h2>
-<p>When you request an AI analysis of a chart image:</p>
+<section id="part-2" data-label="Privacy"><h2>Sharing and exports</h2>
+<p>When you choose to share an analysis, the app prepares a text report or PDF on your device. It includes chart labels, levels and AI observations. Review the preview for sensitive information. Screenshots and private journal notes are excluded. Only apps you select in the Android share sheet receive the shared report. Copies saved outside the app are managed by you and the receiving app.</p>
+</section>
+<section id="part-3" data-label="Privacy"><h2>Processing and reports</h2>
+<p>Some builds send requests through a managed Firebase service before AI analysis. The service uses Firebase App Check, Play Integrity and anonymous Firebase Authentication to verify requests. When checking Premium, the service may use the RevenueCat app user identifier. It uses hashed identifiers for rate limits, short-lived validation records and report deduplication. The service does not intentionally save model prompts or chart images to its database. Google and other providers may process service and security logs under their applicable terms.</p>
+<p>Reporting an AI response sends a screen category and the reason you choose. A managed report includes a random reference so the app can retry delivery. The reporting feature excludes the original question, chart image and answer. The report may be sent through Firebase Analytics or queued for the managed service. Contact support below for help with a specific concern.</p>
+</section>
+<section id="part-4" data-label="Privacy"><h2>Diagnostics and measurement</h2>
 <ul>
-<li>The image is processed using multimodal AI vision technology (Google Gemini API) over secure encrypted connections (TLS/HTTPS).</li>
-<li>The image is analyzed solely to identify technical candlestick structures, chart patterns (such as double bottoms, flags, or head & shoulders), support/resistance levels, and risk-to-reward ratios.</li>
-<li>The image is not used to identify individuals, nor is it linked to your personal identity.</li>
+<li>Google Analytics for Firebase records usage and outcome events such as feature visits, duration, rejection reasons, subscription plan, purchase outcomes and ad value data. These can be associated with app instance identifiers and device information.</li>
+<li>Firebase Crashlytics processes crash details, device and app version, diagnostic events and stack traces.</li>
+<li>Firebase Remote Config supplies feature settings. Firebase Cloud Messaging and Android background jobs support notifications. You can turn notifications off in Settings.</li>
+<li>Free lesson progress is saved on your device. Interactive charts load from a chart provider inside the app. The chart site receives the requested instrument and connection information and may use cookies under its own privacy policy. Charts are not captured automatically. Where a scan is available, confirming it sends the chart image for AI analysis.</li>
+<li>Opening a historical chart requests price data from the European Central Bank, GitHub Pages or Hugging Face. These hosts can receive your IP address, request time and requested dataset. If you tap Analyze, the chart drawn from those prices is processed like an uploaded chart.</li>
+<li>Optional interface translation uses downloaded language models on your device. Model downloads may use Wi-Fi or mobile data when you allow it.</li>
 </ul>
 </section>
-<section id="part-3" data-label="Privacy"><h2>Diagnostics and Measurement</h2>
-<p>TradePulse AI uses standard Google developer services to maintain stability and improve functionality:</p>
-
-<ul>
-<li><strong>Google Analytics for Firebase</strong> — records aggregated, anonymous usage events (for example: opening the TradingView live chart, scanning a chart image, opening the handbook, or logging a journal trade). This helps us understand which tools are useful and need improvement. No personally identifiable information is collected.</li>
-<li><strong>Firebase Crashlytics</strong> — if the app crashes or encounters an unhandled error, Crashlytics automatically collects diagnostic device state (such as Android OS version, device model, and error stack trace) so our engineering team can fix bugs promptly.</li>
-</ul>
+<section id="part-5" data-label="Privacy"><h2>Advertisements</h2>
+<p>Tradepulse AI may display non-intrusive advertisements served through <strong>Google AdMob</strong>. AdMob may use standard advertising identifiers (such as Android Advertising ID) in accordance with Google's privacy standards to serve contextual or interest-based ads where permitted by your device settings.</p>
 </section>
-<section id="part-4" data-label="Privacy"><h2>Advertisements</h2>
-<p>TradePulse AI may display non-intrusive advertisements served through <strong>Google AdMob</strong>. AdMob may use standard advertising identifiers (such as Android Advertising ID) in accordance with Google's privacy standards to serve contextual or interest-based ads where permitted by your device settings.</p>
+<section id="part-6" data-label="Privacy"><h2>Purchases and Subscriptions</h2>
+<p>Tradepulse AI Premium subscriptions are purchased through <strong>Google Play</strong>. Google processes your payment details; we never receive or store your card, UPI or bank information.</p>
+<p>To validate purchases and manage subscriptions we use <strong>RevenueCat</strong> (RevenueCat, Inc.) as a service provider. When you buy or restore a subscription, the app shares the Google Play purchase receipt (purchase token, product and plan, purchase and expiry dates) and a random, anonymous app user ID with RevenueCat. RevenueCat uses this only to verify the purchase with Google Play and tell the app whether Premium is active. We do not link your purchase to your name or email. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
 </section>
-<section id="part-5" data-label="Privacy"><h2>Children's Privacy</h2>
-<p>TradePulse AI is an educational financial tool intended for adult traders and students of technical analysis. It does not knowingly collect any data from children under 13 years of age.</p>
+<section id="part-7" data-label="Privacy"><h2>Children's Privacy</h2>
+<p>Tradepulse AI is an educational financial tool intended for adult traders and students of technical analysis. It does not knowingly collect any data from children under 13 years of age.</p>
 </section>
-<section id="part-6" data-label="Privacy"><h2>Contact Us</h2>
+<section id="part-8" data-label="Privacy"><h2>Contact Us</h2>
 <p>If you have questions about this privacy policy or your data, contact us at:</p>
-
 <p><strong>Email:</strong> <a href="mailto:prahantlabs@gmail.com">prahantlabs@gmail.com</a></p>
 <p><strong>Developer:</strong> PrahantLabs</p>
 </section>
