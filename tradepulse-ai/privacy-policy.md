@@ -32,7 +32,7 @@ Reporting an AI response sends a screen category and the reason you choose. A ma
 - Google Analytics for Firebase records usage and outcome events such as feature visits, duration, rejection reasons, subscription plan, purchase outcomes and ad value data. These can be associated with app instance identifiers and device information.
 - Firebase Crashlytics processes crash details, device and app version, diagnostic events and stack traces.
 - Firebase Remote Config supplies feature settings. Firebase Cloud Messaging and Android background jobs support notifications. You can turn notifications off in Settings.
-- Free lesson progress is saved on your device. Opening an interactive market chart opens a provider page in the app’s embedded web viewer. The chart site receives the requested instrument and connection information and may use cookies under its own privacy policy. Tradepulse AI does not automatically capture these pages.
+- Free lesson progress is saved on your device. Opening an interactive chart loads the TradingView widget inside the app. The chart site receives the requested instrument and connection information and may use cookies under its own privacy policy. Tradepulse AI does not capture the widget or send its contents for AI analysis.
 - Opening a historical chart requests price data from the European Central Bank, GitHub Pages or Hugging Face. These hosts can receive your IP address, request time and requested dataset. If you tap Analyze, the chart drawn from those prices is processed like an uploaded chart.
 - Optional interface translation uses downloaded language models on your device. Model downloads may use Wi-Fi or mobile data when you allow it.
 
