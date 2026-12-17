@@ -25,9 +25,10 @@ Tradepulse AI is developed by PrahantLabs. By installing and using this applicat
 - You agree not to reverse engineer, decompile, or attempt to extract source algorithms or proprietary prompts from the application.
 - The app operates without user accounts. Your free daily allowance is shown in the app. You can wait for it to reset or choose a Premium plan.
 
-## 3. Historical Market Data and Third-Party Services
+## 3. Market Charts and Third-Party Services
 
-- Charts show historical observations, not current quotes. Check the date shown. ECB reference rates are available free at https://www.ecb.europa.eu and are for information only. Stock charts use securities-js/market-data and BTC/USD charts use Maketo Bitcoin Historical Returns, licensed under https://creativecommons.org/licenses/by/4.0/. Tradepulse AI plots selected periods from these datasets.
+- Interactive market charts open on independent websites. Quotes may be delayed or unavailable. Review the time shown and the site’s terms. Only upload content you are allowed to share for analysis.
+- Practice charts show historical observations, not current quotes. Check the date shown. ECB reference rates are available free at https://www.ecb.europa.eu and are for information only. Stock charts use securities-js/market-data and BTC/USD charts use Maketo Bitcoin Historical Returns, licensed under https://creativecommons.org/licenses/by/4.0/. Tradepulse AI plots selected periods from these datasets.
 - PrahantLabs makes no guarantee regarding the uninterrupted availability, precision, or latency of external market data feeds.
 
 ## 4. Tradepulse AI Premium Subscriptions
