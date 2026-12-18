@@ -31,4 +31,9 @@ listing. Everything added after them lives in a folder of its own.
 - [Privacy Policy](tradepulse-ai/privacy-policy.md)
 - [Terms of Use](tradepulse-ai/terms.md)
 
+## Maya AI
+
+- [Privacy Policy](maya-ai/privacy-policy.md)
+- [Terms of Use](maya-ai/terms.md)
+
 Contact: prahantlabs@gmail.com
