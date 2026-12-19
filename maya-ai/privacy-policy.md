@@ -8,7 +8,7 @@ permalink: /maya-ai/privacy-policy/
 
 Last updated 18 December 2026 · Offline edition 1.0.0
 
-PrahantLabs develops Maya AI (com.lbstudio.companionai). This policy explains how the offline edition handles information. You can use the app without an account, phone number or email address.
+PrahantLabs develops Maya AI (com.prahantstudio.maya.ai). This policy explains how the offline edition handles information. You can use the app without an account, phone number or email address.
 
 ## Adults and fictional companions
 
